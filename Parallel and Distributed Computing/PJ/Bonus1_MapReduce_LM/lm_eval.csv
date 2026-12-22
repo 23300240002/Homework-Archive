@@ -1,0 +1,6 @@
+label,sentence,mle_ppl,laplace_ppl,sb_avg_log_score,trigram_hit_rate
+in_domain_fluent_1,the parallel system partitions large matrix blocks with low latency,1.75,1.78,-0.5604,90.91%
+in_domain_fluent_2,each worker node aggregates inverted index postings across multiple nodes,2.26,2.40,-0.8167,90.91%
+unseen_combination,the scheduler process optimizes distributed language models without lock contention,2.52,2.75,-0.9262,90.91%
+shuffled_ungrammatical,latency low with blocks matrix large partitions system parallel the,inf,164.73,-5.5753,0.00%
+out_of_domain_oov,quantum elephants dance silently over purple mountains,inf,204.12,-13.6976,0.00%

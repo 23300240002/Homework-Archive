@@ -1,0 +1,11 @@
+{"word":"a","postings":[["doc01",1],["doc03",2]]}
+{"word":"an","postings":[["doc02",1]]}
+{"word":"apple","postings":[["doc01",2],["doc02",1]]}
+{"word":"can","postings":[["doc03",1]]}
+{"word":"can't","postings":[["doc03",1]]}
+{"word":"past","postings":[["doc02",1]]}
+{"word":"river","postings":[["doc01",1],["doc02",1],["doc03",1]]}
+{"word":"run","postings":[["doc03",1]]}
+{"word":"runs","postings":[["doc01",1],["doc02",1]]}
+{"word":"the","postings":[["doc02",1]]}
+{"word":"tree","postings":[["doc02",1],["doc03",1]]}
